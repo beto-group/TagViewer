@@ -5,12 +5,10 @@ autoLoad: true
 ---
 
 ```datacorejsx
-////////////////////////////////////////////////////
-///             Viewer Entry Point               ///
-////////////////////////////////////////////////////
 const activeFile = dc.resolvePath("TAG VIEWER");
-const folderPath = activeFile.substring(0, activeFile.lastIndexOf('/'));
+const folderPath = activeFile 
+    ? activeFile.substring(0, activeFile.lastIndexOf('/')) 
+    : "_RESOURCES/DATACORE/_DONE/TagViewer";
 const { View } = await dc.require(folderPath + "/src/index.jsx");
-
-return <View />;
+return await View({ folderPath, dc });
 ```

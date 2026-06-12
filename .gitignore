@@ -1,0 +1,8 @@
+.DS_Store
+data/cache/
+data/config.json
+temp-eslint-config.mjs
+
+# Keep standard assets directories tracked
+!assets/image/
+!assets/videos/

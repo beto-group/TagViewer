@@ -17,8 +17,8 @@ repository:
   - https://github.com/beto-group/TagViewer
 missing: []
 resources:
-  - assets/tag_viewer.webp
-  - assets/tagviewer.clip.gif
+  - assets/image/preview_1.webp
+  - assets/videos/preview.gif
 type: DatacoreComponent
 target: Datacore
 security:
